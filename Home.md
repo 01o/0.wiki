@@ -1,1 +1,1 @@
-Welcome to the EAST wiki!
+Welcome to the 01o wiki!
